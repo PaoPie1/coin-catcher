@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="CoinCatcher"
-run/main_scene="uid://2rw5ir2mw87s"
+run/main_scene="uid://c0nx2epkpfapw"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
